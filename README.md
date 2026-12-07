@@ -74,7 +74,7 @@ All six pass in the Lens Studio 5.23.2 preview, each run on a freshly restarted 
 ## How it was built
 
 - **Plan.** The `plan-lens` skill turned the idea into the design brief: one spatial moment, five done criteria, and the JSON checklist as the AI-facing interface.
-- **Build.** Claude Code built the Lens through the Lens Studio MCP. In the first build session, CLAD's Specs skills (`lens-studio-router`, `specs-build-experience`, `specs-leaf-write-scenarios`) were read as guides rather than loaded as a plugin. The follow-up session loaded the CLAD plugin and used those three skills, plus CLAD's step agents, to move the card to its final place, re-run all tests one by one on a restarted preview, and write the demo scenario.
+- **Build.** Claude Code built the Lens through the Lens Studio MCP. In the first build session, CLAD's Specs skills (`lens-studio-router`, `specs-build-experience`, `specs-leaf-write-scenarios`) were read as guides rather than loaded as a plugin. The follow-up session loaded the CLAD plugin, and Claude Code invoked those three skills and two of CLAD's step agents. In that session it applied the design brief's 1.5 m show distance for the card, re-ran all tests one by one on a restarted preview, and wrote the demo scenario.
 - **Test.** Every done criterion has a LEAF scenario, and all six pass.
 
 ## Next steps on real glasses
