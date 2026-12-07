@@ -1,0 +1,12 @@
+{
+  "schema": "checked-points/1",
+  "note": "The things to check before leaving home. An AI agent or a script can write this file from a floor plan; the Lens reads whatever list is here. Positions are in metres in the preview room (x right, y up, z toward the start position).",
+  "look_seconds": 1.5,
+  "look_max_distance_m": 1.6,
+  "door": { "id": "front_door", "label": "Front door", "position": [0.0, 1.0, -3.0] },
+  "points": [
+    { "id": "stove", "label": "Stove", "kind": "knob",  "position": [-1.2, 0.9, -1.5] },
+    { "id": "window", "label": "Window", "kind": "latch", "position": [1.4, 1.2, -1.8] },
+    { "id": "lock",  "label": "Lock",  "kind": "lock",  "position": [0.35, 1.0, -2.95] }
+  ]
+}

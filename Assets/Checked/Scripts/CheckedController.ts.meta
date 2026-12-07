@@ -1,0 +1,115 @@
+- !<AssetImportMetadata/5e7a2e4b-31cb-474e-bed6-3c47ee0648b0>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 83e691f4-5c23-4131-bc07-6997fef60d11
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 83e691f4-5c23-4131-bc07-6997fef60d11
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 44b01b63-3d1f-43f5-8959-ad5157fbe24d
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/44b01b63-3d1f-43f5-8959-ad5157fbe24d>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  ComponentUid: 43177e1e-c3aa-4cc9-acb6-cb43e066b808
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    camera: false
+    cardCentreHeightM: false
+    cardHideDistanceM: false
+    cardInnerEdgeFromDoorCm: false
+    cardMinHeightCm: false
+    cardShowDistanceM: false
+    cardTextCm: false
+    cardTimeTextCm: false
+    cardWidthCm: false
+    checklist: false
+    doorCard: false
+    edgeArrowDistanceCm: false
+    leaveButton: false
+    leaveButtonBelowCardCm: false
+    leaveButtonSizeCm: false
+    lookAngleDeg: false
+    markCheckCm: false
+    markHeightCm: false
+    markMaterial: false
+    markTimeTextCm: false
+    pinchTargetDiameterCm: false
+    ringDiameterCm: false
+    summarySeconds: false
+    uncheckedBrightness: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - checklist: !<reference.JsonAsset> 00000000-0000-0000-0000-000000000000
+      camera: !<reference.Camera> 00000000-0000-0000-0000-000000000000
+      markMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      doorCard: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      leaveButton: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      lookAngleDeg: !<float> 10.000000
+      pinchTargetDiameterCm: !<float> 15.000000
+      ringDiameterCm: !<float> 10.000000
+      uncheckedBrightness: 0.350000
+      markHeightCm: !<float> 5.000000
+      markCheckCm: !<float> 2.000000
+      markTimeTextCm: !<float> 2.000000
+      cardShowDistanceM: !<float> 1.000000
+      cardHideDistanceM: 1.300000
+      cardWidthCm: !<float> 28.000000
+      cardMinHeightCm: !<float> 16.000000
+      cardTextCm: !<float> 3.000000
+      cardTimeTextCm: !<float> 2.000000
+      cardInnerEdgeFromDoorCm: !<float> 50.000000
+      cardCentreHeightM: 1.200000
+      leaveButtonSizeCm: !<float> 4.000000
+      leaveButtonBelowCardCm: !<float> 5.000000
+      summarySeconds: !<float> 2.000000
+      edgeArrowDistanceCm: !<float> 120.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input Asset.JsonAsset checklist
+    - "// @input Component.Camera camera {\"hint\":\"World camera (the user's head)\"}"
+    - '// @input Asset.Material markMaterial {"hint":"Unlit, transparent, two-sided material for marks"}'
+    - '// @input SceneObject doorCard {"hint":"Card on the wall beside the door (authored, placed by this script)"}'
+    - '// @input SceneObject leaveButton {"hint":"UIKit Button under the card"}'
+    - '// @input float lookAngleDeg = 10 {"hint":"Looking at = the point is within this angle of the centre of view"}'
+    - // @input float pinchTargetDiameterCm = 15
+    - // @input float ringDiameterCm = 10
+    - // @input float uncheckedBrightness = 0.35
+    - // @input float markHeightCm = 5
+    - // @input float markCheckCm = 2
+    - // @input float markTimeTextCm = 2
+    - '// @input float cardShowDistanceM = 1.5 {"hint":"Card shows within this floor distance of the door"}'
+    - '// @input float cardHideDistanceM = 1.8 {"hint":"Card hides past this floor distance (no flicker at the edge)"}'
+    - // @input float cardWidthCm = 28
+    - // @input float cardMinHeightCm = 16
+    - // @input float cardTextCm = 3
+    - // @input float cardTimeTextCm = 2
+    - '// @input float cardInnerEdgeFromDoorCm = 50 {"hint":"Card inner edge, measured right of the door centre"}'
+    - // @input float cardCentreHeightM = 1.2
+    - // @input float leaveButtonSizeCm = 4
+    - "// @input float leaveButtonBelowCardCm = 5 {\"hint\":\"Leave button centre, measured below the card's bottom edge\"}"
+    - // @input float summarySeconds = 2
+    - // @input float edgeArrowDistanceCm = 120

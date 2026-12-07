@@ -1,0 +1,52 @@
+- !<AssetImportMetadata/97d658f2-c848-4629-aaaf-2183060d7f96>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 9469c380-ac43-4c0a-a7e6-3542b9d37e3c
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 9469c380-ac43-4c0a-a7e6-3542b9d37e3c
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 5bb5baf0-c56c-4671-b1ee-6cab46f82caa
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/5bb5baf0-c56c-4671-b1ee-6cab46f82caa>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  ComponentUid: f159aaef-694d-47cb-a174-5fc1cb8a0ca7
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    boxMesh: false
+    checklist: false
+    roomMaterial: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - checklist: !<reference.JsonAsset> 00000000-0000-0000-0000-000000000000
+      boxMesh: !<reference.RenderMesh> 00000000-0000-0000-0000-000000000000
+      roomMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input Asset.JsonAsset checklist
+    - '// @input Asset.RenderMesh boxMesh {"hint":"1 cm cube mesh"}'
+    - '// @input Asset.Material roomMaterial {"hint":"Lit material with a baseColor parameter"}'
